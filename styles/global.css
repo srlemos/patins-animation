@@ -48,5 +48,10 @@ h2 {
 }
 
 body {
-  background-color: var(--snitap-joy-mid);
+  background-color: var(--background);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
 }
